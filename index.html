@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#51217E">
+    <meta name="description" content="Aprenda Arquitetura de Computadores em Libras.">
+
+    <title>Quem sou eu? | Arquitetura de Computadores</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">▣</span>
+            </div>
+
+            <div class="header-text">
+                <h1>Quem sou eu?</h1>
+                <p>Arquitetura de Computadores</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="video-section">
+
+            <div class="section-heading">
+                <h2>Aprenda em Libras</h2>
+                <p>
+                    Assista ao vídeo e conheça o sinal
+                    correspondente ao componente.
+                </p>
+            </div>
+
+            <div class="video-container">
+
+                <div id="video-placeholder" class="video-placeholder">
+                    <span class="placeholder-icon">▶</span>
+                    <h3>Vídeo em Libras</h3>
+                    <p>O vídeo será exibido aqui.</p>
+                </div>
+
+                <iframe
+                    id="video-player"
+                    title="Vídeo educativo em Libras"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    hidden>
+                </iframe>
+
+            </div>
+
+            <div id="error-message" class="error-message" hidden>
+                <h3>Vídeo não encontrado</h3>
+                <p>
+                    Verifique o QR Code ou o endereço utilizado
+                    para acessar este conteúdo.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="instruction">
+            <div class="instruction-icon">✋</div>
+
+            <div>
+                <h3>Observe e aprenda!</h3>
+                <p>
+                    Conheça os sinais de Libras relacionados
+                    à Arquitetura de Computadores.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            Quem sou eu? — Arquitetura de Computadores
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,262 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+:root {
+    --purple: #51217E;
+    --purple-light: #DCC9F2;
+    --blue: #B9DDF2;
+    --green: #BFE8DB;
+    --beige: #F6E5C9;
+    --dark: #25223A;
+    --background: #FAF9FC;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CABEÇALHO */
+
+.header {
+    background: var(--purple);
+    padding: 25px 20px;
+    color: var(--white);
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    background: var(--purple-light);
+    color: var(--purple);
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-icon {
+    font-size: 38px;
+}
+
+.header-text h1 {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.header-text p {
+    color: var(--purple-light);
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.main-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+    flex: 1;
+}
+
+.video-section {
+    width: 100%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    color: var(--purple);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #71677B;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* REPRODUTOR DE VÍDEO */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #E9E2F0;
+    border: 2px solid var(--purple-light);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: none;
+    top: 0;
+    left: 0;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.placeholder-icon {
+    color: var(--purple);
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.video-placeholder h3 {
+    color: var(--purple);
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.video-placeholder p {
+    color: #71677B;
+}
+
+/* MENSAGEM DE ERRO */
+
+.error-message {
+    background: #FCE8E6;
+    color: #9C3028;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.error-message p {
+    margin-top: 5px;
+}
+
+/* INSTRUÇÃO */
+
+.instruction {
+    background: var(--purple-light);
+    border-radius: 15px;
+    margin-top: 30px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.instruction-icon {
+    background: var(--white);
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.instruction h3 {
+    color: var(--purple);
+    margin-bottom: 5px;
+}
+
+.instruction p {
+    color: var(--dark);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* RODAPÉ */
+
+.footer {
+    background: #F0EAF7;
+    text-align: center;
+    padding: 20px;
+    color: #71677B;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 20px 15px;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-icon {
+        font-size: 30px;
+    }
+
+    .header-text h1 {
+        font-size: 23px;
+    }
+
+    .header-text p {
+        font-size: 12px;
+    }
+
+    .main-container {
+        padding: 30px 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .instruction {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .instruction h3 {
+        font-size: 16px;
+    }
+
+    .instruction p {
+        font-size: 13px;
+    }
+
+}
